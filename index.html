@@ -10,42 +10,27 @@
     <!-- Header -->
     <header class="header">
         <div class="header-content">
-            <h1 class="main-title">⚽ LEYENDAS DEL FÚTBOL ⚽</h1>
-            <p class="subtitle">Descubre los mejores futbolistas de todos los tiempos</p>
+            <h1 class="main-title">⚽ LEYENDAS DEL FÚTBOL MUNDIAL ⚽</h1>
+            <p class="subtitle">Los mejores futbolistas de todos los tiempos - Títulos, logros y estadísticas</p>
         </div>
     </header>
 
     <!-- Main Container -->
     <div class="container">
-        <!-- Chat Mateus -->
-        <aside class="chat-container">
-            <div class="chat-header">
-                <h2>💬 Mateus</h2>
-                <p class="chat-subtitle">IA Experta en Fútbol</p>
-            </div>
-            <div class="chat-messages" id="chatMessages">
-                <div class="message bot-message">
-                    <p>¡Hola! Soy Mateus, tu asistente experto en fútbol. Pregúntame sobre jugadores, títulos, récords y más. ⚽</p>
-                </div>
-            </div>
-            <div class="chat-input-container">
-                <input type="text" id="userInput" class="chat-input" placeholder="Pregunta sobre fútbol...">
-                <button id="sendBtn" class="send-btn">Enviar</button>
-            </div>
-        </aside>
-
-        <!-- Main Content -->
-        <main class="main-content">
-            <!-- Filtros -->
+        <!-- Filtros -->
+        <div class="filters-section">
+            <h2 class="filter-title">Filtrar por Posición</h2>
             <div class="filters">
-                <button class="filter-btn active" data-filter="all">Todos</button>
-                <button class="filter-btn" data-filter="delantero">Delanteros</button>
-                <button class="filter-btn" data-filter="centrocampista">Centrocampistas</button>
-                <button class="filter-btn" data-filter="defensa">Defensas</button>
-                <button class="filter-btn" data-filter="portero">Porteros</button>
+                <button class="filter-btn active" data-filter="all">🌟 Todos</button>
+                <button class="filter-btn" data-filter="delantero">⚡ Delanteros</button>
+                <button class="filter-btn" data-filter="centrocampista">🎯 Centrocampistas</button>
+                <button class="filter-btn" data-filter="defensa">🛡️ Defensas</button>
+                <button class="filter-btn" data-filter="portero">🥅 Porteros</button>
             </div>
+        </div>
 
-            <!-- Galería de Jugadores -->
+        <!-- Galería de Jugadores -->
+        <main class="main-content">
             <div class="players-grid" id="playersGrid">
                 <!-- Los jugadores se cargarán aquí con JavaScript -->
             </div>
@@ -54,7 +39,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2026 Leyendas del Fútbol - Todos los derechos reservados | Creado con ❤️ para los amantes del fútbol</p>
+        <p>&copy; 2026 Leyendas del Fútbol - Todos los derechos reservados ⚽ | Creado para los verdaderos amantes del fútbol</p>
     </footer>
 
     <script src="script.js"></script>
