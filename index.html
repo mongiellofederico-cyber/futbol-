@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leyendas del Fútbol - Football Legends</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="main-title">⚽ LEYENDAS DEL FÚTBOL ⚽</h1>
+            <p class="subtitle">Descubre los mejores futbolistas de todos los tiempos</p>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Chat Mateus -->
+        <aside class="chat-container">
+            <div class="chat-header">
+                <h2>💬 Mateus</h2>
+                <p class="chat-subtitle">IA Experta en Fútbol</p>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <p>¡Hola! Soy Mateus, tu asistente experto en fútbol. Pregúntame sobre jugadores, títulos, récords y más. ⚽</p>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="userInput" class="chat-input" placeholder="Pregunta sobre fútbol...">
+                <button id="sendBtn" class="send-btn">Enviar</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Filtros -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="delantero">Delanteros</button>
+                <button class="filter-btn" data-filter="centrocampista">Centrocampistas</button>
+                <button class="filter-btn" data-filter="defensa">Defensas</button>
+                <button class="filter-btn" data-filter="portero">Porteros</button>
+            </div>
+
+            <!-- Galería de Jugadores -->
+            <div class="players-grid" id="playersGrid">
+                <!-- Los jugadores se cargarán aquí con JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Leyendas del Fútbol - Todos los derechos reservados | Creado con ❤️ para los amantes del fútbol</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
